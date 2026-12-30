@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-30",
+  "items": [
+    {
+      "title": "Rescuing a self-hosted Sentry that had been down for weeks",
+      "url": "https://skyejen.github.io/devops/portfolio/sentry-rescue/",
+      "date": "2026-07",
+      "platform": "Case studies"
+    },
+    {
+      "title": "Diagnosing a build trigger that failed silently",
+      "url": "https://skyejen.github.io/devops/portfolio/ugs-trigger/",
+      "date": "2026-07",
+      "platform": "Case studies"
+    },
+    {
+      "title": "The Living Stars - infrastructure and operations",
+      "url": "https://skyejen.github.io/devops/portfolio/living-stars/",
+      "date": "2026-05",
+      "platform": "Side projects"
+    }
+  ]
+}
