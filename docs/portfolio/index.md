@@ -1,4 +1,4 @@
-# :material-server-network: DevOps Portfolio
+# :material-briefcase-variant-outline: DevOps Portfolio
 
 Case studies from real DevOps and platform work (production incidents, CI/CD, and self-hosted services), plus a side project where I run the whole stack myself. Each one is documented end to end, from the first symptom (or first commit) to the fix and what I'd do differently.
 

@@ -12,16 +12,16 @@
       {% include ".icons/" ~ icon ~ ".svg" %}
     </label>
     <div class="sj-brand">
-      <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="{{ config.site_name | e }}" class="md-header__button md-logo" aria-label="{{ config.site_name }}" data-md-component="logo">
+      <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" class="md-header__button md-logo" aria-label="{{ config.site_name }}" data-md-component="logo">
         {% include "partials/logo.html" %}
       </a>
       <div class="md-header__title sj-header-title">
         <div class="md-header__ellipsis">
           <div class="md-header__topic">
             <span class="md-ellipsis">
-              <a class="sj-user" href="https://skyejen.github.io" title="skyejen">skyejen</a>
+              <a class="sj-user" href="https://skyejen.github.io">skyejen</a>
               <span class="sj-slash">/</span>
-              <a class="sj-repo" href="{{ nav.homepage.url | url }}" title="Home">devops</a>
+              <a class="sj-repo" href="{{ nav.homepage.url | url }}">devops</a>
             </span>
           </div>
         </div>

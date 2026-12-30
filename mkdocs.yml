@@ -27,8 +27,8 @@ theme:
     - search.suggest
     - content.code.copy
     - toc.follow
-  logo: images/devops-v1.png
-  favicon: images/devops-v1.png
+  logo: images/devops-v1-1.png
+  favicon: images/devops-v1-1.png
   icon:
     repo: fontawesome/brands/github
 
