@@ -64,6 +64,9 @@ extra:
 plugins:
   - search
 
+hooks:
+  - hooks/latest_feed.py
+
 nav:
   - Home: index.md
   - Portfolio:
