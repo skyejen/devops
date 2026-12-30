@@ -14,7 +14,7 @@
 
 ## :material-clipboard-text-outline: The setup { data-toc-label="The setup" }
 
-The Living Stars is a live web app (an interactive knowledge-graph star map, see the [companion write-up on the app itself](https://skyejen.github.io/generalist-tech/portfolio/living-stars/)), which I built as my solo side-project. This piece is about everything around it: getting it hosted, giving it a real database, deploying it automatically, keeping dev and prod separate, and setting up backups for proper data loss prevention.
+The Living Stars is a live web app (an interactive knowledge-graph star map, see the [companion write-up on the app itself](https://skyejen.github.io/python/portfolio/living-stars/)), which I built as my solo side-project. This piece is about everything around it: getting it hosted, giving it a real database, deploying it automatically, keeping dev and prod separate, and setting up backups for proper data loss prevention.
 
 ## :material-sitemap-outline: Architecture { data-toc-label="Architecture" }
 
@@ -50,4 +50,4 @@ The result is a self-running, 30-day rolling backup history with next to no ongo
 
 This was my first time running something real end to end, on my own: pushing code and watching it go live, keeping a real database healthy, splitting dev from prod, and trusting that the data is safe if a day goes badly. Setting up safety nets and solid workflows, and being genuinely in control of (and accountable for) the whole thing, was a refreshing and empowering experience.
 
-That said, the learning was a by-product. The real reason for the project was that it was a surprise for my wonderful boyfriend, and that was the fuel to make it run smoothly and securely. More on that in the [companion write-up](https://skyejen.github.io/generalist-tech/portfolio/living-stars/)!
+That said, the learning was a by-product. The real reason for the project was that it was a surprise for my wonderful boyfriend, and that was the fuel to make it run smoothly and securely. More on that in the [companion write-up](https://skyejen.github.io/python/portfolio/living-stars/)!
